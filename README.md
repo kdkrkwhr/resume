@@ -2,6 +2,20 @@
 
 GitHub Pages에 올릴 수 있는 정적 이력서 사이트입니다. 별도 빌드나 패키지 설치가 필요하지 않습니다.
 
+[![이력서 첫 화면과 핵심 분야 카드](./docs/images/readme-preview.png)](https://kdkrkwhr.github.io/resume/)
+
+## 페이지 구성
+
+```mermaid
+flowchart LR
+    Content["index.html · 소개와 경력, 프로젝트"] --> Page["방문자가 읽는 이력서"]
+    Style["style.css · 화면 배치와 타이포그래피"] --> Page
+    Page --> Projects["공개 데모와 소스"]
+    Page --> Notes["기술 글과 구체적인 작업 사례"]
+```
+
+경력과 프로젝트 링크는 [index.html](./index.html)에서, 화면의 배치와 스타일은 [style.css](./style.css)에서 수정합니다. [공개 이력서 보기](https://kdkrkwhr.github.io/resume/)
+
 ## 미리보기
 
 `index.html`을 브라우저로 열거나, 이 폴더에서 `python -m http.server 8000`을 실행한 뒤 `http://localhost:8000`에 접속합니다.
